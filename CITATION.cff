@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "A depth-averaged discontinuous Galerkin morphodynamic model with orthogonal bubble function-based boundary treatment"
+version: "1.0.0"
+date-released: "2026-07-07"
+authors:
+  - family-names: "Ling"
+    given-names: "Guoming"
+    affiliation: "Kyushu University"
+repository-code: "https://github.com/GM-Ling/DG-morphodynamic"
+license: "MIT"

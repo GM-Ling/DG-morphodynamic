@@ -61,6 +61,8 @@ Some result files may be large because they contain time-dependent numerical out
 The exact file names and formats may differ among examples depending on the corresponding computational setup.
 
 ## Citation
+The archived version of this repository is available on Zenodo:
+https://doi.org/10.5281/zenodo.21381350
 
 When using these data, please cite the associated manuscript:
 
